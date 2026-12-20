@@ -1,5 +1,7 @@
 # ReceiptRunner
 
+**Live demo:** https://receiptrunner-machineage.vercel.app
+
 ReceiptRunner is a browser-only demonstration of deterministic agent-run receipts. It uses six authored synthetic scenarios and a fixed planner; it does not call an LLM, connect to customer systems, or store personal data.
 
 The demo can run an individual scenario, verify its recorded policy checks and SHA-256 step chain, edit a receipt step to demonstrate tamper detection, replay a run to compare hashes, and evaluate all six scenarios with clean and planted-failure inputs. Results describe this deterministic fixture engine only; they are not evidence about a production agent or an independent security audit.
